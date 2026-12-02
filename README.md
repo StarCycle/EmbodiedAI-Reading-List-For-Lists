@@ -36,6 +36,8 @@
 
 [具身智能入门指南](https://github.com/TianxingChen/Embodied-AI-Guide)
 
+[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
+
 [awesome-humanoid-learning](https://github.com/jonyzhang2023/awesome-humanoid-learning)
 
 [Awesome-Video-Robotic-Papers](https://github.com/H-Freax/Awesome-Video-Robotic-Papers)
